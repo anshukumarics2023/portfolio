@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Anshu Kumari</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">Portfolio</div>
+      <nav class="nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="profile-image">
+        <img src="Anshu_Pro.jpeg" alt="Profile Photo">
+      </div>
+      <h1 class="hero-title">Hi, I'm <span class="accent">Anshu Kumari</span></h1>
+      <p class="hero-subtitle">
+        Frontend Developer & Computer Science Student passionate about creating beautiful web experiences
+      </p>
+      <div class="hero-buttons">
+        <a href="Anshu_Resume.pdf" target="_blank" rel="noopener noreferrer">
+          <button class="btn btn-primary">
+            <i data-lucide="download"></i> Download Resume
+          </button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            I'm a frontend developer in my 3rd year of Computer Science. I'm really excited about internships because I want to learn more and improve my skills. While I don't have much backend experience yet, I'm eager to learn and take on new challenges.
+          </p>
+          <p>
+            When I'm not studying or coding, you can find me exploring new web technologies, working on personal projects, or participating in coding competitions and hackathons.
+          </p>
+          <div class="contact-info">
+            <div class="contact-item">
+              <i data-lucide="graduation-cap"></i> <span>3rd Year CS Student</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="code"></i> <span>Frontend Developer</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">Quick Facts</h3></div>
+          <div class="card-content">
+            <div class="fact-item"><span class="fact-label">Study Year</span><span class="fact-value">3rd Year</span></div>
+            <div class="fact-item"><span class="fact-label">Projects Built</span><span class="fact-value">3+</span></div>
+            <div class="fact-item"><span class="fact-label">Technologies Learned</span><span class="fact-value">5+</span></div>
+            <div class="fact-item"><span class="fact-label">Coffee Consumed</span><span class="fact-value">∞</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">Skills & Expertise</h2>
+      <div class="skills-grid">
+        <!-- Frontend Development Skills -->
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">Frontend Development</h3></div>
+          <div class="card-content">
+            <!-- HTML/CSS -->
+            <div class="skill-item">
+              <div class="skill-header"><span>HTML/CSS</span><span class="skill-percentage">90%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+            </div>
+            <!-- JavaScript -->
+            <div class="skill-item">
+              <div class="skill-header"><span>JavaScript</span><span class="skill-percentage">70%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="85"></div></div>
+            </div>
+            <!-- React.js -->
+            <div class="skill-item">
+              <div class="skill-header"><span>React.js</span><span class="skill-percentage">50%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programming Languages -->
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">Programming Languages</h3></div>
+          <div class="card-content">
+            <div class="skill-item">
+              <div class="skill-header"><span>C++</span><span class="skill-percentage">80%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Java</span><span class="skill-percentage">70%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Python</span><span class="skill-percentage">45%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Others -->
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">Tools & Others</h3></div>
+          <div class="card-content">
+            <div class="skill-item">
+              <div class="skill-header"><span>Git/GitHub</span><span class="skill-percentage">65%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>VS Code</span><span class="skill-percentage">90%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Current Projects -->
+  <section class="current-projects">
+    <div class="container">
+      <h2 class="section-title">Current Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image"><div class="badge badge-blue">Learning</div></div>
+          <div class="card-header"><h3 class="card-title">Travels Application</h3>
+            <p class="card-description">
+              Building a travel web app to browse trips, manage bookings, and plan itineraries using HTML, CSS & JavaScript.
+            </p>
+          </div>
+          <div class="card-content">
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <div class="project-progress">
+              <div class="progress-header"><span>Progress</span><span>30%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-progress="30"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Previous Projects -->
+  <section id="projects" class="previous-projects">
+    <div class="container">
+      <h2 class="section-title">Previous Projects</h2>
+      <div class="projects-grid-3">
+        <!-- Portfolio -->
+        <div class="project-card">
+          <div class="project-image"><img src="port.png" alt="Portfolio Website"></div>
+          <div class="card-header"><h3 class="card-title">Personal Portfolio</h3>
+            <p class="card-description">My first portfolio site built with HTML, CSS & JavaScript to showcase my projects.</p>
+          </div>
+          <div class="card-content">
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <div class="project-buttons">
+              <button class="btn btn-outline btn-sm"><i data-lucide="github"></i> Code</button>
+              <button class="btn btn-primary btn-sm"><i data-lucide="external-link"></i> Live Demo</button>
+            </div>
+          </div>
+        </div>
+        <!-- Weather App -->
+        <div class="project-card">
+          <div class="project-image"><img src="unnamed.png" alt="Weather App"></div>
+          <div class="card-header"><h3 class="card-title">Weather App</h3>
+            <p class="card-description">A simple weather app displaying current weather using a weather API & vanilla JS.</p>
+          </div>
+          <div class="card-content">
+            <div class="tags">
+              <span class="tag">HTML</span><span class="tag">JavaScript</span><span class="tag">Weather API</span><span class="tag">CSS3</span>
+            </div>
+            <div class="project-buttons">
+              <button class="btn btn-outline btn-sm"><i data-lucide="github"></i> Code</button>
+              <button class="btn btn-primary btn-sm"><i data-lucide="external-link"></i> Live Demo</button>
+            </div>
+          </div>
+        </div>
+        <!-- TechBlog -->
+        <div class="project-card">
+          <div class="project-image"><img src="tech.jpeg" alt="Blog Platform"></div>
+          <div class="card-header"><h3 class="card-title">TechBlog</h3>
+            <p class="card-description">A responsive tech blog website featuring tutorials on programming languages.</p>
+          </div>
+          <div class="card-content">
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <div class="project-buttons">
+              <button class="btn btn-outline btn-sm"><i data-lucide="github"></i> Code</button>
+              <button class="btn btn-primary btn-sm"><i data-lucide="external-link"></i> Live Demo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-content">
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="contact-subtitle">I’m always excited to connect with fellow developers, learn from others, and collaborate on interesting projects.</p>
+        <div class="contact-trigger" id="contactTrigger">
+          <button class="btn btn-primary btn-lg contact-btn"><i data-lucide="mail"></i> Get In Touch</button>
+        </div>
+      </div>
+    </div>
+    <div class="contact-expanded" id="contactExpanded">
+      <div class="container contact-grid">
+        <div class="contact-form-section">
+          <h3 class="form-title">Send Message</h3>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group"><label for="name" class="form-label">Name</label><input type="text" id="name" name="name" class="form-input" required></div>
+            <div class="form-group"><label for="email" class="form-label">Email</label><input type="email" id="email" name="email" class="form-input" required></div>
+            <div class="form-group"><label for="message" class="form-label">Message</label><textarea id="message" name="message" rows="4" class="form-textarea" required></textarea></div>
+            <button type="submit" class="btn btn-primary"><i data-lucide="send"></i> Send Message</button>
+          </form>
+        </div>
+        <div class="contact-info-section">
+          <h3 class="info-title">Contact Information</h3>
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:your.email@example.com" class="contact-value">your.email@example.com</a>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+1234567890" class="contact-value">+1 (234) 567‑8900</a>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i data-lucide="linkedin"></i>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" class="contact-value">linkedin.com/in/yourprofile</a>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i data-lucide="github"></i>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/yourusername" target="_blank" class="contact-value">github.com/yourusername</a>
+              </div>
+            </div>
+          </div>
+          <div class="social-links-section">
+            <h4 class="social-title">Follow Me</h4>
+            <div class="social-links">
+              <a href="https://github.com/yourusername" target="_blank" class="social-link"><i data-lucide="github"></i></a>
+              <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social-link"><i data-lucide="linkedin"></i></a>
+              <a href="https://twitter.com/yourusername" target="_blank" class="social-link"><i data-lucide="twitter"></i></a>
+              <a href="mailto:your.email@example.com" class="social-link"><i data-lucide="mail"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">Portfolio</div>
+      <div class="footer-text">© 2025 Anshu Kumari. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
